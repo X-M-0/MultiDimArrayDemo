@@ -1,7 +1,7 @@
 import java.util.Scanner;
 public class Body {
     public static void MassIndex(double weight, double height) {
-        double bmi = weight / (height * height);3
+        double bmi = weight / (height * height);
         if (bmi < 18.5) {
             System.out.println("Underweight: less than 18.5");
         } else if (bmi >= 18.5 && bmi <= 24.9) {
